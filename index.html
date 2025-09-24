@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+
+  <title>Revisão Js</title>
+</head>
+<body>
+<h1>Perguntas e Respostas:</h1>
+<ol>
+  <li>Quais as principais características da Linguagem JavaScript? <i><b>R: É uma linguagem que não é sensitivecase, pode ser usado tanto no front como no back,é interpretativa e orientada a objetos.</b></i></li>
+  <br> 
+  <li>Quais as formas de realizar a declaração de variáveis em JavaScript e quais as suas diferenças? <i><b>R: let, que é uma variavél que pode ser alterada ao decorrer do código, const, que é uma variavél contante não podendo ser alterada, e a var,que é comum e pode ser alterada </i></b> </li>
+  <br>
+  <li>Quando podemos utilizar um template literal e como é a sua aplicação?<i><b>R: Template literals são utilizados quando precisamos de strings mais dinâmicas, legíveis e fáceis de manter. Eles são muito úteis para concatenar variáveis sem precisar usar o operador +, escrever textos grandes com múltiplas linhas de forma simples e até mesmo criar estruturas como trechos de HTML de maneira mais organizada. Aplicação: (´${variável}´)</b></i></li>
+<br>
+<li> Como funciona o Document Object Model? <i><b>R: O DOM é a representação do HTML como árvore de objetos que o JavaScript usa para acessar e modificar elementos da página.</b></i></li>
+<br>
+<li>Quais os tipos de objetos presentes no DOM? <i><b>R:Os principais tipos de objetos do DOM são Document, Element, Text, Attr e Event, que representam a página, elementos, textos, atributos e eventos, respectivamente.</b></i></li>
+<br>
+<li>Como podemos buscar e acessar os elementos HTML na árvore do DOM e quais 
+as diferenças entre eles? <i><b>R:Podemos buscar elementos HTML usando id ou class. O id identifica um único elemento, enquanto a class pode ser usada em vários elementos da página.</b></i></li>
+<br>
+<li> Quais as diferenças entre o método AddEventListener e a propriedade Eventos? <i><b>R: addEventListener permite adicionar várias funções para responder a um evento no mesmo elemento e removê-las se necessário, enquanto as propriedades de evento (como onclick) só permitem uma função por vez, substituindo a anterior.</b></i></li>
+<br>
+<li>Qual a importância de utilizar funções para o desenvolvimento de um código? <i><b>R: Para organização do código, e também para não ficar repetindo muito algo que pode ser reaproveitado.</b></i></li>
+<br>
+<li>Quais as diferenças entre as funções tradicionais composta pela palavra 
+reservada “function” e a função do tipo arrow (arrow function)? <i><b>R: A função Arrow function, escreve em menor linhas de codigo o que uma function faria em maior linhas de codigo. E Funções tradicionais (function) têm seu próprio this e arguments, enquanto arrow functions (() =>) herdam o this do escopo externo, não possuem arguments.</b></i></li>
+<br>
+<li> Qual a diferença entre Objetos e Array em JavaScript? <i><b>R: Arrays são listas ordenadas de valores acessados por índice, enquanto objetos armazenam informações em pares chave-valor, permitindo acessar dados por nomes. </b></i></li>
+<br>
+<li> Quais os principais métodos para a manipulação de Arrays em JavaScript? <i><b>R: Os principais métodos de arrays em JavaScript são .push(), .pop(), .shift(), .unshift(), .splice(), .slice(), .forEach(), .map(), .filter(), .reduce() e .sort(), usados para adicionar, remover, iterar e ordenar elementos. </b></i></li>
+</ol>
+<h2>Codigos:</h2>
+<ul><li>1-Crie um código capaz de criar elementos HTML de maneira dinâmica, por 
+exemplo, parágrafo, listas, links e tabelas, de acordo com a escolha do usuário. </li></ul>
+<br> 
+<h3>Gerador Dinâmico de Elementos</h3>
+<br>
+  <label for="tipo">Escolha o tipo de elemento:</label>
+  <select id="tipo">
+    <option value="p">Parágrafo</option>
+    <option value="ul">Lista</option>
+    <option value="a">Link</option>
+    <option value="table">Tabela</option>
+  </select>
+
+  <input type="text" id="conteudo" placeholder="Digite o conteúdo">
+
+  <button id="criar">Criar Elemento</button>
+<div id="resultado" style="margin-top:20px;"></div>
+<br>
+  <ul><li>2-Crie um código no qual é possível adicionar eventos a página HTML, como clique, 
+pressionar uma tecla, preencher os dados e apresentar o resultado em tela. 
+Organize o código em funções. </li></ul>
+  <br>
+  <h3>Exemplo de Eventos em JavaScript</h3>
+
+  <!-- Botão de clique -->
+  <button id="botaoClique">Clique aqui</button>
+
+  <!--  teclado -->
+  <input type="text" id="inputTecla" placeholder="Digite algo e pressione Enter">
+
+  <!-- Formulário -->
+  <form id="formDados">
+    <input type="text" id="nome" placeholder="Digite seu nome">
+    <input type="number" id="idade" placeholder="Digite sua idade">
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div id="resultado2" style="margin-top:20px; border-top:1px solid #000; padding-top:10px;"></div>
+<br>
+  <ul><li>3-Crie um pequeno sistema que gerencie um carrinho de compras, permitindo o 
+usuário adicionar ou remover itens do carrinho. Utilize array para o 
+desenvolvimento da questão e aplique a interatividade através do DOM.</li></ul>
+  <br>
+   <h3>Carrinho de Compras</h3>
+
+  <input type="text" id="itemInput" placeholder="Digite o nome do item">
+<button onclick="adicionarItem()">Adicionar Item</button>
+<ul id="carrinhoLista"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
